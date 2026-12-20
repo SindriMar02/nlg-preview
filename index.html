@@ -7,7 +7,7 @@
 <meta name="description" content="50 PC tölvur, tveir racing sims, einkaherbergi og VIP herbergi í Egilshöll. Spilatímar, afmæli og hópar.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0a0b0d">
-<script>(function(){var t=document.documentElement;t.classList.remove("no-js"),t.classList.add("js");function n(e){t.getAttribute("data-input")!==e&&t.setAttribute("data-input",e)}addEventListener("pointerdown",function(){n("pointer")},!0),addEventListener("keydown",function(e){e.key==="Shift"||e.key==="Control"||e.key==="Alt"||e.key==="Meta"||n("key")},!0);var o=new URLSearchParams(location.search);o.get("lang")==="en"&&(t.lang="en"),o.get("room")==="color"&&t.classList.add("room-colour"),matchMedia("(prefers-reduced-motion: reduce)").matches||(t.classList.add("motion"),window.__failsafe=setTimeout(function(){t.classList.remove("motion")},4e3))})();</script>
+<script>(function(){var t=document.documentElement;t.classList.remove("no-js"),t.classList.add("js");function n(e){t.getAttribute("data-input")!==e&&t.setAttribute("data-input",e)}addEventListener("pointerdown",function(){n("pointer")},!0),addEventListener("keydown",function(e){e.key==="Shift"||e.key==="Control"||e.key==="Alt"||e.key==="Meta"||n("key")},!0);var o=new URLSearchParams(location.search);o.get("lang")==="en"&&(t.lang="en"),o.get("room")==="color"&&t.classList.add("room-colour"),matchMedia("(prefers-reduced-motion: reduce)").matches||(t.classList.add("motion"),!location.hash&&!(window.scrollY>40)&&t.classList.add("loading"),window.__failsafe=setTimeout(function(){t.classList.remove("motion","loading")},4e3))})();</script>
 <link rel="preload" href="assets/fonts/Panchang-Extrabold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" media="(max-width: 899px)" imagesizes="100vw" imagesrcset="assets/img/hero-tall-480.webp 480w, assets/img/hero-tall-780.webp 780w, assets/img/hero-tall-1200.webp 1200w, assets/img/hero-tall-1560.webp 1560w">
 <link rel="preload" as="image" media="(min-width: 900px)" imagesizes="100vw" imagesrcset="assets/img/hero-wide-960.webp 960w, assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-1920.webp 1920w">
@@ -19,6 +19,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 <body>
+<div class="loader" aria-hidden="true" data-lenis-prevent><svg viewBox="0 0 1920 800"></svg></div>
 <a class="skip" href="#main" data-i="skip">Fara beint í efni</a>
 
 <div class="awning" aria-hidden="true"></div>
